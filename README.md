@@ -12,3 +12,20 @@ qmlrpc-scanner.exe -u http://target.com/rpc
 
 # Multiple targets
 qmlrpc-scanner.exe -f targets.txt -t 10
+
+
+
+Features
+✅ Windows Native EXE
+
+✅ Auto POC Generation
+
+✅ Multi-target Scanning
+
+✅ SQL Injection Detection
+
+✅ Command Injection Testing
+
+✅ XXE Vulnerability Scanning
+
+✅ Path Traversal Detection
